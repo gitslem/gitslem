@@ -1,8 +1,3 @@
-📍 Ontario ↔ Canada | 🤖 Proof of Work 
-
-at Reworkio, and open to collab
-'the proof should speak louder than their pitch...see evidence before you see an invoice.'
-
 ## 🛠 Skills
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow?logo=javascript&logoColor=white)
